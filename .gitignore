@@ -1,0 +1,35 @@
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/*.egg-info/
+
+# IDE (optional local debug)
+.vscode/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Env / OS
+.env
+.DS_Store
+*.log
+
+# Local glossary data
+apps/server/data/
+
+# Models / caches
+**/.cache/
+**/models/
+
+# Session recordings
+**/data/recordings/
+
+# Swift / Xcode
+**/.build/
+**/*.dSYM/
